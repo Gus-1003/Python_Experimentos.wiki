@@ -29,7 +29,11 @@
 ## Onde realizo o download do Python:
 * https://www.python.org/downloads/
 
-# Integrated Dvelipment Environment ou Ambiente de Desenvolvimento Integrado (IDE)
+
+***
+
+
+# Integrated Development Environment ou Ambiente de Desenvolvimento Integrado (IDE)
 
 * Software com recursos que facilitam o desenvolvimento de aplicações;
 * Tem como objetivo simplificar funções onerosas do dia a dia;

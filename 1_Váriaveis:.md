@@ -1,10 +1,5 @@
 # Introdução as Variáveis
 
-
-***
-## Manipulação:
-
-***
 ## Operadores Aritméticos:
 * Soma -> "+"
 * Subtração -> "-"
@@ -16,7 +11,6 @@
 * Resto -> "%"
 
 
-***
 ## Conversão de tipos:
 * Descobrir o tipo da Variável:
      - type(Variável)
@@ -26,7 +20,7 @@
      - int(Variável) -> Convertendo para Inteiro
      - float(Variável) -> Convertendo para Decimal
 
-***
-## Iterações com Usuário:
-* print("mensagem") -> Saida de informações / Imprime mensagens no console
+
+## Interações com Usuário:
+* print("mensagem") -> Saída de informações / Imprime mensagens no console
 * x = input("Questionamento ou pedido") -> Entrada de dados

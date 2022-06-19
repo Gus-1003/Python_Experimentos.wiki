@@ -1,14 +1,18 @@
 # Introdução as Variáveis
 
+## Atribuição:
+* Ocorre quando uma variável armazena algum dos tipos de dados;
+* Sinal representativo -> " = "
+
 ## Operadores Aritméticos:
-* Soma -> "+"
-* Subtração -> "-"
-* Multiplicação -> "*"
-* Divisão -> "/"
+* Soma -> " + "
+* Subtração -> " - "
+* Multiplicação -> " * "
+* Divisão -> " / "
 
-* Potenciação -> "**"
+* Potenciação -> " ** "
 
-* Resto -> "%"
+* Resto -> " % "
 
 
 ## Conversão de tipos:
